@@ -69,12 +69,8 @@ const LANGUAGES = [
 const WEBSITE = "www.pkg.com.pk";
 const EMAIL = "info@pkg.com.pk";
 const PHONE = "+92 42 111 097 111";
-const WHATSAPP = "+923001110971";
-const SOCIAL_LINKS = {
-  facebook: "https://www.facebook.com/PKGInternational/",
-  linkedin: "https://www.linkedin.com/company/pkg-international-shipping-&-logistics-ltd/",
-  twitter: "https://twitter.com/pkgintl"
-};
+const WHATSAPP = "+92300971244";
+
 const SKETCH_BG_URL = "https://img.freepik.com/premium-photo/sketch-truck-front-warehouse_1020495-231362.jpg";
 
 const LAHORE_LOCATION = "https://www.google.com/maps/place/PKG+International+Shipping+%26+Logistics+Ltd/@31.4242198,74.2436897,17z/data=!3m1!4b1!4m6!3m5!1s0x391903e3041b728b:0x1ec4b32d242edeaa!8m2!3d31.4242198!4d74.2436897!16s%2Fg%2F11f_zxv3tx?entry=ttu";
